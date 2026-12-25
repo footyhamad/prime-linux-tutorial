@@ -19,7 +19,7 @@ For the external drive method your Internal HDD isn't even touched at all.
 TLDR: yes it is reversible, and no you won't lose any data.
 :::
 
-::: details What consoles are compatible? <Badge type="tip" text="Up to 14.02" />
+::: details What consoles are compatible? <Badge type="tip" text="Up to 14.05" />
 All consoles that can run a homebrew enabler (like GoldHEN or ps4hen) are able to run Linux.
 
 Every console has a different southbridge, and all three are supported since the 7.3.x kernel.
